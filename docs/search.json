@@ -1,31 +1,59 @@
 [
   {
-    "objectID": "news/2026-02-18-mlsa-book.html",
-    "href": "news/2026-02-18-mlsa-book.html",
-    "title": "New book: Machine Learning in Survival Analysis",
+    "objectID": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
+    "href": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
+    "title": "New publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database",
     "section": "",
-    "text": "My online textbook Machine Learning in Survival Analysis, co-authored with Raphael Sonabend, is now available at mlsabook.com. The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open GitHub repository"
+    "text": "Study protocol for the use of propofol in adult intensive care unit patients …, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2025-10-01-menstrual-blood-ai-project.html",
-    "href": "news/2025-10-01-menstrual-blood-ai-project.html",
-    "title": "New project: Menstrual Blood Analysis with AI",
+    "objectID": "news/2026-01-15-deep-generative-models-dsa.html",
+    "href": "news/2026-01-15-deep-generative-models-dsa.html",
+    "title": "New publication: Deep generative models in digital subtraction angiography (DSA)",
     "section": "",
-    "text": "We started the Menstrual Blood AI project, exploring menstrual blood as a non-invasive diagnostic tool using AI. The project targets early detection of endometriosis, diabetes, and cancer biomarkers — aiming to reduce the 7–10 year diagnostic delay for endometriosis.\nProject page"
+    "text": "Artificial Intelligence Review\nDeep generative models such as GANs, VAEs, and diffusion models have demonstrated remarkable success in static medical imaging tasks. This systematic review synthesizes 20 peer-reviewed studies published between 2018 and 2025, offering a comprehensive analysis of generative model usage in angiographic imaging, covering tasks such as image generation, vessel segmentation, and stenosis detection.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2025-03-01-flexible-modelling-recurrent-events.html",
-    "href": "news/2025-03-01-flexible-modelling-recurrent-events.html",
-    "title": "New publication: Flexible modelling of time-varying exposures and recurrent events",
+    "objectID": "news/2025-07-01-predictive-modeling-periodontitis.html",
+    "href": "news/2025-07-01-predictive-modeling-periodontitis.html",
+    "title": "New publication: Predictive modeling for step II therapy response in periodontitis",
     "section": "",
-    "text": "Journal of the Royal Statistical Society Series C: Applied Statistics\nA flexible modelling approach to analyse time-varying exposures and recurrent events in team sports injuries, based on the piece-wise exponential additive mixed model. The effects of past high-intensity training loads may accumulate over time, and a penalty approach is proposed to identify the relevant time window at which past exposures impact current risk.\nFind paper on Google Scholar"
+    "text": "npj Digital Medicine\nMachine learning models were developed to predict changes in periodontal probing depth after step II therapy using patient-, tooth-, and site-specific clinical covariates. While predictive performance based on routine clinical data remains limited, models can stratify periodontal sites into meaningful categories and estimate the probability of pocket improvement.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "talks.html",
-    "href": "talks.html",
-    "title": "Talks & Workshops",
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
     "section": "",
-    "text": "2020\nA General Machine Learning Framework for Survival Analysis ECML PKDD 2020 — Gent, Belgium (Virtual) — September 19, 2020\nPiece-wise exponential (Additive Mixed) Modelling Tools for Survival Analysis ISCB41 — Krakow, Poland (Virtual) — August 25, 2020\npammtools: Survival Analysis using Generalized Additive Mixed Models R/Medicine 2020 — Virtual — August 29, 2020\n\n\n2019\nMapping Trypanasoma cruzi Infection Prevalence NTD Modelling Consortium Technical Meeting — Oxford, UK — March 18, 2019\n\n\n2017\nPenalized Estimation of Cumulative Effects 10th International Conference of the ERCIM WG (CMStatistics 2017) — London — December 17, 2017\nCoalition Analysis (KOALA) appliedR MeetUp — Munich, Germany — September 20, 2017"
+    "text": "New publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database\n\n\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew project: Menstrual Blood Analysis with AI\n\n\n\n\n\n\n\n\nOct 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Predictive modeling for step II therapy response in periodontitis\n\n\n\n\n\n\n\n\nJul 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Flexible modelling of time-varying exposures and recurrent events\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "pammtools\nR package for fitting and analyzing piece-wise exponential additive mixed models (PAMMs) for survival analysis. Flexible modeling of time-varying effects, cumulative effects, and competing risks.\nDocumentation | CRAN | GitHub\n\n\n\n\n\nmlr3proba\nR package extending the mlr3 ecosystem for probabilistic predictions and survival analysis. Unified interface for survival learners, measures, and prediction types.\nDocumentation | GitHub\n\n\n\n\n\nMenstrual Blood AI\nExploring menstrual blood as a non-invasive diagnostic tool using AI. Targeting early detection of endometriosis, diabetes, and cancer biomarkers from an underutilized biological resource.\nProject page\n\n\n\n\n\nMachine Learning in Survival Analysis\nOnline textbook co-authored with Raphael Sonabend covering machine learning methods for survival analysis. Includes theory, worked examples in R, and practical guidance for practitioners.\nRead online\n\n\n\n\n\ncoalitions\nR package for Bayesian estimation of coalition probabilities in multi-party democracies. Combines survey data with MCMC sampling to estimate seat distributions and coalition scenarios.\nDocumentation | CRAN | GitHub\n\n\n\n\n\n\nCODAG — COVID-19 Data Analysis Group\nCollaborative research initiative at LMU Munich analyzing COVID-19 infection data, disease progression, and resource demand forecasting. Joint effort of the Institute for Statistics, the Institute for Medical Informatics, Biometrics and Epidemiology, and LMU’s Data Science Initiative.\nProject page"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Andreas Bender",
+    "section": "",
+    "text": "Head Machine Learning Consulting Unit (MLCU) Munich Center for Machine Learning (MCML) LMU Munich\nI am the head of the Machine Learning Consulting Unit (MLCU) at the Munich Center for Machine Learning and Senior Lecturer at the Department of Statistics at LMU Munich.\nMy research focuses on statistical and machine learning methods for non-standard data with correlations (hierarchical, longitudinal, spatial) and complex temporal processes with sampling bias and partial observability (survival analysis).\nI’m passionate about scientific consulting and knowledge transfer into domain science and industry."
+  },
+  {
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Andreas Bender",
+    "section": "Latest News",
+    "text": "Latest News\n\n\n\n\n\n\n\n\nNew publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database\n\n\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\n\n\n\nNew book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#highlight-projects",
+    "href": "index.html#highlight-projects",
+    "title": "Andreas Bender",
+    "section": "Highlight Projects",
+    "text": "Highlight Projects\n\n\n\n\n\n\n\n\n\n\npammtools\n\n\nR package for survival analysis using piece-wise exponential additive mixed models (PAMMs).\n\n\n\n\nhref\n\n\nhttps://adibender.github.io/pammtools/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMachine Learning in Survival Analysis\n\n\nOnline textbook co-authored with Raphael Sonabend covering ML methods for survival analysis.\n\n\n\n\nhref\n\n\nhttps://www.mlsabook.com\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nmlr3proba\n\n\nR package extending mlr3 for probabilistic predictions and survival analysis.\n\n\n\n\nhref\n\n\nhttps://mlr3proba.mlr-org.com/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMenstrual Blood AI\n\n\nExploring menstrual blood as a non-invasive diagnostic tool using AI.\n\n\n\n\nhref\n\n\nhttps://menstrualbloodai.my.canva.site/mai\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
@@ -39,21 +67,21 @@
     "href": "publications.html#section",
     "title": "Publications",
     "section": "2026",
-    "text": "2026\n\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis"
+    "text": "2026\n\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis\nStudy protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
   },
   {
     "objectID": "publications.html#section-1",
     "href": "publications.html#section-1",
     "title": "Publications",
     "section": "2025",
-    "text": "2025\n\nPredictive modeling for step II therapy response in periodontitis-model development and validation\nFlexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries\nReduction Techniques for Survival Analysis\nMulti-state Models For Modeling Disease Histories Based On Longitudinal Data\nMachine learning-based forecasting of daily acute ischemic stroke admissions using weather data\nHigh‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression\nmlr3extralearners: Expanding the mlr3 Ecosystem with Community-Driven Learner Integration\nEnhancing Traffic Accident Classifications: Application of NLP Methods for City Safety\nOn Training Survival Models with Scoring Rules"
+    "text": "2025\n\nPredictive modeling for step II therapy response in periodontitis-model development and validation\nFlexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries\nReduction Techniques for Survival Analysis\nMachine learning-based forecasting of daily acute ischemic stroke admissions using weather data\nMulti-state Models For Modeling Disease Histories Based On Longitudinal Data\nHigh‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression\nmlr3extralearners: Expanding the mlr3 Ecosystem with Community-Driven Learner Integration\nEnhancing Traffic Accident Classifications: Application of NLP Methods for City Safety\nOn Training Survival Models with Scoring Rules"
   },
   {
     "objectID": "publications.html#section-2",
     "href": "publications.html#section-2",
     "title": "Publications",
     "section": "2024",
-    "text": "2024\n\nDeep learning for survival analysis: a review\nRecurrent events analysis with piece-wise exponential additive mixed models\nHeterogeneous treatment effect estimation for observational data using model-based forests\nTime-varying determinants of graft failure in pediatric kidney transplantation in Europe\nIntroducing recurrent event analyses to assess species interactions based on camera‐trap data: A comparison with time‐to‐first‐event approaches\nA Large-Scale Neutral Comparison Study of Survival Models on Low-Dimensional Data\nRelevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database\nFlexible additive models for multi-event survival analysis"
+    "text": "2024\n\nDeep learning for survival analysis: a review\nRecurrent events analysis with piece-wise exponential additive mixed models\nHeterogeneous treatment effect estimation for observational data using model-based forests\nTime-varying determinants of graft failure in pediatric kidney transplantation in Europe\nIntroducing recurrent event analyses to assess species interactions based on camera‐trap data: A comparison with time‐to‐first‐event approaches\nRelevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database\nA Large-Scale Neutral Comparison Study of Survival Models on Low-Dimensional Data\nFlexible additive models for multi-event survival analysis"
   },
   {
     "objectID": "publications.html#section-3",
@@ -119,52 +147,31 @@
     "text": "2012\n\nRandom forest Gini importance favours SNPs with large minor allele frequency: impact, sources and recommendations"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Andreas Bender",
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks & Workshops",
     "section": "",
-    "text": "Head Machine Learning Consulting Unit (MLCU) Munich Center for Machine Learning (MCML) LMU Munich\nI am the head of the Machine Learning Consulting Unit (MLCU) at the Munich Center for Machine Learning and Senior Lecturer at the Department of Statistics at LMU Munich.\nMy research focuses on statistical and machine learning methods for non-standard data with correlations (hierarchical, longitudinal, spatial) and complex temporal processes with sampling bias and partial observability (survival analysis).\nI’m passionate about scientific consulting and knowledge transfer into domain science and industry."
+    "text": "2020\nA General Machine Learning Framework for Survival Analysis ECML PKDD 2020 — Gent, Belgium (Virtual) — September 19, 2020\nPiece-wise exponential (Additive Mixed) Modelling Tools for Survival Analysis ISCB41 — Krakow, Poland (Virtual) — August 25, 2020\npammtools: Survival Analysis using Generalized Additive Mixed Models R/Medicine 2020 — Virtual — August 29, 2020\n\n\n2019\nMapping Trypanasoma cruzi Infection Prevalence NTD Modelling Consortium Technical Meeting — Oxford, UK — March 18, 2019\n\n\n2017\nPenalized Estimation of Cumulative Effects 10th International Conference of the ERCIM WG (CMStatistics 2017) — London — December 17, 2017\nCoalition Analysis (KOALA) appliedR MeetUp — Munich, Germany — September 20, 2017"
   },
   {
-    "objectID": "index.html#latest-news",
-    "href": "index.html#latest-news",
-    "title": "Andreas Bender",
-    "section": "Latest News",
-    "text": "Latest News\n\n\n\n\n\n\n\n\nNew book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\n\n\n\n\n\nNew project: Menstrual Blood Analysis with AI\n\n\n\n\n\n\n\n\nOct 1, 2025\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html#highlight-projects",
-    "href": "index.html#highlight-projects",
-    "title": "Andreas Bender",
-    "section": "Highlight Projects",
-    "text": "Highlight Projects\n\n\n\n\n\n\n\n\n\n\npammtools\n\n\nR package for survival analysis using piece-wise exponential additive mixed models (PAMMs).\n\n\n\n\nhref\n\n\nhttps://adibender.github.io/pammtools/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMachine Learning in Survival Analysis\n\n\nOnline textbook co-authored with Raphael Sonabend covering ML methods for survival analysis.\n\n\n\n\nhref\n\n\nhttps://www.mlsabook.com\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nmlr3proba\n\n\nR package extending mlr3 for probabilistic predictions and survival analysis.\n\n\n\n\nhref\n\n\nhttps://mlr3proba.mlr-org.com/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMenstrual Blood AI\n\n\nExploring menstrual blood as a non-invasive diagnostic tool using AI.\n\n\n\n\nhref\n\n\nhttps://menstrualbloodai.my.canva.site/mai\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "news/2025-03-01-flexible-modelling-recurrent-events.html",
+    "href": "news/2025-03-01-flexible-modelling-recurrent-events.html",
+    "title": "New publication: Flexible modelling of time-varying exposures and recurrent events",
     "section": "",
-    "text": "pammtools\nR package for fitting and analyzing piece-wise exponential additive mixed models (PAMMs) for survival analysis. Flexible modeling of time-varying effects, cumulative effects, and competing risks.\nDocumentation | CRAN | GitHub\n\n\n\n\n\nmlr3proba\nR package extending the mlr3 ecosystem for probabilistic predictions and survival analysis. Unified interface for survival learners, measures, and prediction types.\nDocumentation | GitHub\n\n\n\n\n\nMenstrual Blood AI\nExploring menstrual blood as a non-invasive diagnostic tool using AI. Targeting early detection of endometriosis, diabetes, and cancer biomarkers from an underutilized biological resource.\nProject page\n\n\n\n\n\nMachine Learning in Survival Analysis\nOnline textbook co-authored with Raphael Sonabend covering machine learning methods for survival analysis. Includes theory, worked examples in R, and practical guidance for practitioners.\nRead online\n\n\n\n\n\ncoalitions\nR package for Bayesian estimation of coalition probabilities in multi-party democracies. Combines survey data with MCMC sampling to estimate seat distributions and coalition scenarios.\nDocumentation | CRAN | GitHub\n\n\n\n\n\n\nCODAG — COVID-19 Data Analysis Group\nCollaborative research initiative at LMU Munich analyzing COVID-19 infection data, disease progression, and resource demand forecasting. Joint effort of the Institute for Statistics, the Institute for Medical Informatics, Biometrics and Epidemiology, and LMU’s Data Science Initiative.\nProject page"
+    "text": "Journal of the Royal Statistical Society Series C: Applied Statistics\nA flexible modelling approach to analyse time-varying exposures and recurrent events in team sports injuries, based on the piece-wise exponential additive mixed model. The effects of past high-intensity training loads may accumulate over time, and a penalty approach is proposed to identify the relevant time window at which past exposures impact current risk.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
+    "objectID": "news/2025-10-01-menstrual-blood-ai-project.html",
+    "href": "news/2025-10-01-menstrual-blood-ai-project.html",
+    "title": "New project: Menstrual Blood Analysis with AI",
     "section": "",
-    "text": "New book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew project: Menstrual Blood Analysis with AI\n\n\n\n\n\n\n\n\nOct 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Predictive modeling for step II therapy response in periodontitis\n\n\n\n\n\n\n\n\nJul 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Flexible modelling of time-varying exposures and recurrent events\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\nNo matching items"
+    "text": "We started the Menstrual Blood AI project, exploring menstrual blood as a non-invasive diagnostic tool using AI. The project targets early detection of endometriosis, diabetes, and cancer biomarkers — aiming to reduce the 7–10 year diagnostic delay for endometriosis.\nProject page"
   },
   {
-    "objectID": "news/2025-07-01-predictive-modeling-periodontitis.html",
-    "href": "news/2025-07-01-predictive-modeling-periodontitis.html",
-    "title": "New publication: Predictive modeling for step II therapy response in periodontitis",
+    "objectID": "news/2026-02-18-mlsa-book.html",
+    "href": "news/2026-02-18-mlsa-book.html",
+    "title": "New book: Machine Learning in Survival Analysis",
     "section": "",
-    "text": "npj Digital Medicine\nMachine learning models were developed to predict changes in periodontal probing depth after step II therapy using patient-, tooth-, and site-specific clinical covariates. While predictive performance based on routine clinical data remains limited, models can stratify periodontal sites into meaningful categories and estimate the probability of pocket improvement.\nFind paper on Google Scholar"
-  },
-  {
-    "objectID": "news/2026-01-15-deep-generative-models-dsa.html",
-    "href": "news/2026-01-15-deep-generative-models-dsa.html",
-    "title": "New publication: Deep generative models in digital subtraction angiography (DSA)",
-    "section": "",
-    "text": "Artificial Intelligence Review\nDeep generative models such as GANs, VAEs, and diffusion models have demonstrated remarkable success in static medical imaging tasks. This systematic review synthesizes 20 peer-reviewed studies published between 2018 and 2025, offering a comprehensive analysis of generative model usage in angiographic imaging, covering tasks such as image generation, vessel segmentation, and stenosis detection.\nFind paper on Google Scholar"
+    "text": "My online textbook Machine Learning in Survival Analysis, co-authored with Raphael Sonabend, is now available at mlsabook.com. The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open GitHub repository"
   }
 ]
