@@ -1,7 +1,8 @@
 [
   {
-    "listing": "/news.html",
+    "listing": "/index.html",
     "items": [
+      "/news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
       "/news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
       "/news/2026-02-18-mlsa-book.html",
       "/news/2026-01-15-deep-generative-models-dsa.html",
@@ -11,8 +12,9 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/news.html",
     "items": [
+      "/news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
       "/news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
       "/news/2026-02-18-mlsa-book.html",
       "/news/2026-01-15-deep-generative-models-dsa.html",
