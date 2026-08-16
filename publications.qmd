@@ -7,7 +7,6 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 ## 2026
 
 - [A large-scale neutral comparison study of survival models on low-dimensional data](https://scholar.google.com/scholar?q=%22A%20large-scale%20neutral%20comparison%20study%20of%20survival%20models%20on%20low-dimensional%20data%22)
-- [Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings](https://scholar.google.com/scholar?q=%22Evaluating%20Machine%20Learning%20Models%20in%20Nonstandard%20Settings%3A%20An%20Overview%20and%20New%20Findings%22)
 - [Reduction techniques for survival analysis](https://scholar.google.com/scholar?q=%22Reduction%20techniques%20for%20survival%20analysis%22)
 - [Deep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review](https://scholar.google.com/scholar?q=%22Deep%20generative%20models%20in%20digital%20subtraction%20angiography%20%28DSA%29%20and%20X-ray%20angiography%3A%20a%20systematic%20review%22)
 - [Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review](https://scholar.google.com/scholar?q=%22Menstrual%20Blood%20as%20a%20Diagnostic%20Tool%20for%20Endometriosis%3A%20Systematic%20Review%22)
@@ -39,6 +38,7 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [A comprehensive machine learning benchmark study for radiomics-based survival analysis of CT imaging data in patients with hepatic metastases of CRC](https://scholar.google.com/scholar?q=%22A%20comprehensive%20machine%20learning%20benchmark%20study%20for%20radiomics-based%20survival%20analysis%20of%20CT%20imaging%20data%20in%20patients%20with%20hepatic%20metastases%20of%20CRC%22)
 - [Time-varying determinants of graft failure in pediatric kidney transplantation in Europe](https://scholar.google.com/scholar?q=%22Time-varying%20determinants%20of%20graft%20failure%20in%20pediatric%20kidney%20transplantation%20in%20Europe%22)
 - [Relevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database](https://scholar.google.com/scholar?q=%22Relevance%20of%20protein%20intake%20for%20weaning%20in%20the%20mechanically%20ventilated%20critically%20ill%3A%20analysis%20of%20a%20large%20international%20database%22)
+- [Evaluating machine learning models in non-standard settings: An overview and new findings](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20non-standard%20settings%3A%20An%20overview%20and%20new%20findings%22)
 - [Challenges in interpreting epidemiological surveillance data–experiences from Germany](https://scholar.google.com/scholar?q=%22Challenges%20in%20interpreting%20epidemiological%20surveillance%20data%E2%80%93experiences%20from%20Germany%22)
 - [On the Connection Between Language Change and Language Processing](https://scholar.google.com/scholar?q=%22On%20the%20Connection%20Between%20Language%20Change%20and%20Language%20Processing%22)
 
