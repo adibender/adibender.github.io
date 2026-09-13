@@ -7,7 +7,7 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 ## 2026
 
 - [A large-scale neutral comparison study of survival models on low-dimensional data](https://scholar.google.com/scholar?q=%22A%20large-scale%20neutral%20comparison%20study%20of%20survival%20models%20on%20low-dimensional%20data%22)
-- [Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings](https://scholar.google.com/scholar?q=%22Evaluating%20Machine%20Learning%20Models%20in%20Nonstandard%20Settings%3A%20An%20Overview%20and%20New%20Findings%22)
+- [Evaluating machine learning models in nonstandard settings: an overview and new findings](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20nonstandard%20settings%3A%20an%20overview%20and%20new%20findings%22)
 - [Reduction techniques for survival analysis](https://scholar.google.com/scholar?q=%22Reduction%20techniques%20for%20survival%20analysis%22)
 - [Deep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review](https://scholar.google.com/scholar?q=%22Deep%20generative%20models%20in%20digital%20subtraction%20angiography%20%28DSA%29%20and%20X-ray%20angiography%3A%20a%20systematic%20review%22)
 - [Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review](https://scholar.google.com/scholar?q=%22Menstrual%20Blood%20as%20a%20Diagnostic%20Tool%20for%20Endometriosis%3A%20Systematic%20Review%22)
@@ -23,8 +23,8 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [Machine learning-based forecasting of daily acute ischemic stroke admissions using weather data](https://scholar.google.com/scholar?q=%22Machine%20learning-based%20forecasting%20of%20daily%20acute%20ischemic%20stroke%20admissions%20using%20weather%20data%22)
 - [High‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression](https://scholar.google.com/scholar?q=%22High%E2%80%90Dimensional%20Variable%20Selection%20With%20Competing%20Events%20Using%20Cooperative%20Penalized%20Regression%22)
 - [Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety](https://scholar.google.com/scholar?q=%22Enhancing%20Traffic%20Accident%20Classifications%3A%20Application%20of%20NLP%20Methods%20for%20City%20Safety%22)
-- [Multi-state Models For Modeling Disease Histories Based On Longitudinal Data](https://scholar.google.com/scholar?q=%22Multi-state%20Models%20For%20Modeling%20Disease%20Histories%20Based%20On%20Longitudinal%20Data%22)
 - [On Training Survival Models with Scoring Rules](https://scholar.google.com/scholar?q=%22On%20Training%20Survival%20Models%20with%20Scoring%20Rules%22)
+- [Multi-state Models For Modeling Disease Histories Based On Longitudinal Data](https://scholar.google.com/scholar?q=%22Multi-state%20Models%20For%20Modeling%20Disease%20Histories%20Based%20On%20Longitudinal%20Data%22)
 
 ## 2024
 
@@ -53,6 +53,7 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [Mundus vult decipi, ergo decipiatur: Visual Communication of Uncertainty in Election Polls](https://scholar.google.com/scholar?q=%22Mundus%20vult%20decipi%2C%20ergo%20decipiatur%3A%20Visual%20Communication%20of%20Uncertainty%20in%20Election%20Polls%22)
 - [EMT-Related Genes Have No Prognostic Relevance in Metastatic Colorectal Cancer as Opposed to Stage II/III: Analysis of the Randomised, Phase III Trial FIRE-3 (AIO KRK 0306; FIRE-3)](https://scholar.google.com/scholar?q=%22EMT-Related%20Genes%20Have%20No%20Prognostic%20Relevance%20in%20Metastatic%20Colorectal%20Cancer%20as%20Opposed%20to%20Stage%20II/III%3A%20Analysis%20of%20the%20Randomised%2C%20Phase%20III%20Trial%20FIRE-3%20%28AIO%20KRK%200306%3B%20FIRE-3%29%22)
 - [Examining properness in the external validation of survival models with squared and logarithmic losses](https://scholar.google.com/scholar?q=%22Examining%20properness%20in%20the%20external%20validation%20of%20survival%20models%20with%20squared%20and%20logarithmic%20losses%22)
+- [When Are Scoring Rules Proper? Bridging Theory and Practice in Survival Model Evaluation](https://scholar.google.com/scholar?q=%22When%20Are%20Scoring%20Rules%20Proper%3F%20Bridging%20Theory%20and%20Practice%20in%20Survival%20Model%20Evaluation%22)
 
 ## 2021
 
