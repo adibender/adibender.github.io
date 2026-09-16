@@ -5,4 +5,6 @@ date: 2026-08-15
 
 *F&S Reviews, 100116, 2026*
 
-[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Menstrual%20Blood%20as%20a%20Diagnostic%20Tool%20for%20Endometriosis%3A%20Systematic%20Review%22)
+Systematic review of menstrual blood as a non-invasive diagnostic medium for endometriosis, synthesising the available evidence on candidate biomarkers and on the methodological quality of existing studies.
+
+[Read the paper (open access)](https://doi.org/10.1016/j.xfnr.2026.100116)
