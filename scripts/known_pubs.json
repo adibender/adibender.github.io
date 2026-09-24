@@ -18,7 +18,7 @@
   "EMT-Related Genes Have No Prognostic Relevance in Metastatic Colorectal Cancer as Opposed to Stage II/III: Analysis of the Randomised, Phase III Trial FIRE-3 (AIO KRK 0306; FIRE-3)",
   "Effects of the housing climate on the foot pad health of fattening turkeys of British United Turkeys 6 origin during the early rearing phase",
   "Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety",
-  "Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings",
+  "Evaluating machine learning models in nonstandard settings: an overview and new findings",
   "Examining properness in the external validation of survival models with squared and logarithmic losses",
   "Factorized structured regression for large-scale varying coefficient models",
   "Flexible additive models for multi-event survival analysis",
@@ -56,6 +56,7 @@
   "Semi-structured deep piecewise exponential models",
   "Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database",
   "Time-varying determinants of graft failure in pediatric kidney transplantation in Europe",
+  "When Are Scoring Rules Proper? Bridging Theory and Practice in Survival Model Evaluation",
   "coalitions: Coalition probabilities in multi-party democracies.",
   "mlr3proba: an R package for machine learning in survival analysis",
   "pammtools: Piece-wise exponential Additive Mixed Modeling tools"

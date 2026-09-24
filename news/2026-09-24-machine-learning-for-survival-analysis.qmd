@@ -1,0 +1,8 @@
+---
+title: "New publication: Machine Learning for Survival Analysis"
+date: 2026-09-24
+---
+
+*Chapman and Hall/CRC, 2027*
+
+[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Machine%20Learning%20for%20Survival%20Analysis%22)

@@ -4,10 +4,13 @@ title: "Publications"
 
 Full list and citation counts on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQAAAAJ&hl=en).
 
+## 2027
+
+- [Machine Learning for Survival Analysis](https://scholar.google.com/scholar?q=%22Machine%20Learning%20for%20Survival%20Analysis%22)
+
 ## 2026
 
 - [A large-scale neutral comparison study of survival models on low-dimensional data](https://scholar.google.com/scholar?q=%22A%20large-scale%20neutral%20comparison%20study%20of%20survival%20models%20on%20low-dimensional%20data%22)
-- [Evaluating machine learning models in nonstandard settings: an overview and new findings](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20nonstandard%20settings%3A%20an%20overview%20and%20new%20findings%22)
 - [Reduction techniques for survival analysis](https://scholar.google.com/scholar?q=%22Reduction%20techniques%20for%20survival%20analysis%22)
 - [Deep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review](https://scholar.google.com/scholar?q=%22Deep%20generative%20models%20in%20digital%20subtraction%20angiography%20%28DSA%29%20and%20X-ray%20angiography%3A%20a%20systematic%20review%22)
 - [Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review](https://scholar.google.com/scholar?q=%22Menstrual%20Blood%20as%20a%20Diagnostic%20Tool%20for%20Endometriosis%3A%20Systematic%20Review%22)
@@ -22,9 +25,9 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [Mlr3extralearners: expanding the mlr3 ecosystem with community-driven learner integration](https://scholar.google.com/scholar?q=%22Mlr3extralearners%3A%20expanding%20the%20mlr3%20ecosystem%20with%20community-driven%20learner%20integration%22)
 - [Machine learning-based forecasting of daily acute ischemic stroke admissions using weather data](https://scholar.google.com/scholar?q=%22Machine%20learning-based%20forecasting%20of%20daily%20acute%20ischemic%20stroke%20admissions%20using%20weather%20data%22)
 - [High‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression](https://scholar.google.com/scholar?q=%22High%E2%80%90Dimensional%20Variable%20Selection%20With%20Competing%20Events%20Using%20Cooperative%20Penalized%20Regression%22)
+- [Multi-state Models For Disease Histories Based On Longitudinal Data](https://scholar.google.com/scholar?q=%22Multi-state%20Models%20For%20Disease%20Histories%20Based%20On%20Longitudinal%20Data%22)
 - [Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety](https://scholar.google.com/scholar?q=%22Enhancing%20Traffic%20Accident%20Classifications%3A%20Application%20of%20NLP%20Methods%20for%20City%20Safety%22)
 - [On Training Survival Models with Scoring Rules](https://scholar.google.com/scholar?q=%22On%20Training%20Survival%20Models%20with%20Scoring%20Rules%22)
-- [Multi-state Models For Modeling Disease Histories Based On Longitudinal Data](https://scholar.google.com/scholar?q=%22Multi-state%20Models%20For%20Modeling%20Disease%20Histories%20Based%20On%20Longitudinal%20Data%22)
 
 ## 2024
 
@@ -39,8 +42,10 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [A comprehensive machine learning benchmark study for radiomics-based survival analysis of CT imaging data in patients with hepatic metastases of CRC](https://scholar.google.com/scholar?q=%22A%20comprehensive%20machine%20learning%20benchmark%20study%20for%20radiomics-based%20survival%20analysis%20of%20CT%20imaging%20data%20in%20patients%20with%20hepatic%20metastases%20of%20CRC%22)
 - [Time-varying determinants of graft failure in pediatric kidney transplantation in Europe](https://scholar.google.com/scholar?q=%22Time-varying%20determinants%20of%20graft%20failure%20in%20pediatric%20kidney%20transplantation%20in%20Europe%22)
 - [Relevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database](https://scholar.google.com/scholar?q=%22Relevance%20of%20protein%20intake%20for%20weaning%20in%20the%20mechanically%20ventilated%20critically%20ill%3A%20analysis%20of%20a%20large%20international%20database%22)
+- [Evaluating machine learning models in non-standard settings: An overview and new findings](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20non-standard%20settings%3A%20An%20overview%20and%20new%20findings%22)
 - [Challenges in interpreting epidemiological surveillance data–experiences from Germany](https://scholar.google.com/scholar?q=%22Challenges%20in%20interpreting%20epidemiological%20surveillance%20data%E2%80%93experiences%20from%20Germany%22)
 - [On the Connection Between Language Change and Language Processing](https://scholar.google.com/scholar?q=%22On%20the%20Connection%20Between%20Language%20Change%20and%20Language%20Processing%22)
+- [Bedeutung der Proteinzufuhr für die Entwöhnung bei mechanisch beatmeten Intensivpatient* innen–Analyse einer großen internationalen Datenbank](https://scholar.google.com/scholar?q=%22Bedeutung%20der%20Proteinzufuhr%20f%C3%BCr%20die%20Entw%C3%B6hnung%20bei%20mechanisch%20beatmeten%20Intensivpatient%2A%20innen%E2%80%93Analyse%20einer%20gro%C3%9Fen%20internationalen%20Datenbank%22)
 
 ## 2022
 
@@ -68,8 +73,8 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 
 - [A general machine learning framework for survival analysis](https://scholar.google.com/scholar?q=%22A%20general%20machine%20learning%20framework%20for%20survival%20analysis%22)
 - [Modelling geospatial distributions of the triatomine vectors of Trypanosoma cruzi in Latin America](https://scholar.google.com/scholar?q=%22Modelling%20geospatial%20distributions%20of%20the%20triatomine%20vectors%20of%20Trypanosoma%20cruzi%20in%20Latin%20America%22)
-- [KOALA: a new paradigm for election coverage: A. Bauer et al.](https://scholar.google.com/scholar?q=%22KOALA%3A%20a%20new%20paradigm%20for%20election%20coverage%3A%20A.%20Bauer%20et%20al.%22)
 - [Analysis of the COVID-19 pandemic in bavaria: adjusting for misclassification](https://scholar.google.com/scholar?q=%22Analysis%20of%20the%20COVID-19%20pandemic%20in%20bavaria%3A%20adjusting%20for%20misclassification%22)
+- [KOALA: a new paradigm for election coverage: A. Bauer et al.](https://scholar.google.com/scholar?q=%22KOALA%3A%20a%20new%20paradigm%20for%20election%20coverage%3A%20A.%20Bauer%20et%20al.%22)
 
 ## 2019
 
@@ -84,6 +89,14 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [Flexible modeling of time-to-event data and exposure-lag-response associations](https://scholar.google.com/scholar?q=%22Flexible%20modeling%20of%20time-to-event%20data%20and%20exposure-lag-response%20associations%22)
 - [coalitions: Coalition probabilities in multi-party democracies.](https://scholar.google.com/scholar?q=%22coalitions%3A%20Coalition%20probabilities%20in%20multi-party%20democracies.%22)
 - [Kosten als Instrument zur Effizienzbeurteilung intensivmedizinischer Funktionseinheiten](https://scholar.google.com/scholar?q=%22Kosten%20als%20Instrument%20zur%20Effizienzbeurteilung%20intensivmedizinischer%20Funktionseinheiten%22)
+
+## 2017
+
+- [Cost analysis as a tool for assessing the efficacy of intensive care units](https://scholar.google.com/scholar?q=%22Cost%20analysis%20as%20a%20tool%20for%20assessing%20the%20efficacy%20of%20intensive%20care%20units%22)
+
+## 2015
+
+- [Kalorienzufuhr und Überlebenswahrscheinlichkeit von Intensivpatienten](https://scholar.google.com/scholar?q=%22Kalorienzufuhr%20und%20%C3%9Cberlebenswahrscheinlichkeit%20von%20Intensivpatienten%22)
 
 ## 2014
 
@@ -100,3 +113,8 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 ## 2012
 
 - [Random forest Gini importance favours SNPs with large minor allele frequency: impact, sources and recommendations](https://scholar.google.com/scholar?q=%22Random%20forest%20Gini%20importance%20favours%20SNPs%20with%20large%20minor%20allele%20frequency%3A%20impact%2C%20sources%20and%20recommendations%22)
+- [Determinants of therapy failure in venom immunotherapy](https://scholar.google.com/scholar?q=%22Determinants%20of%20therapy%20failure%20in%20venom%20immunotherapy%22)
+
+## 
+
+- [Package ‘pacose’](https://scholar.google.com/scholar?q=%22Package%20%E2%80%98pacose%E2%80%99%22)
