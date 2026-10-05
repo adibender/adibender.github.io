@@ -1,0 +1,8 @@
+---
+title: "New publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes"
+date: 2026-10-05
+---
+
+*arXiv preprint arXiv:2609.22188, 2026*
+
+[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Fairness%20Beyond%20Anonymization%3F%20Demographic%20Leakage%20in%20German%20LLM-Generated%20Resumes%22)
