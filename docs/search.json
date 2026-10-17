@@ -1,66 +1,94 @@
 [
   {
-    "objectID": "news/2026-10-16-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "href": "news/2026-10-16-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "objectID": "news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "href": "news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
     "title": "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings",
     "section": "",
     "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
-    "href": "news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
-    "title": "New publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes",
+    "objectID": "news/2026-10-11-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "href": "news/2026-10-11-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "title": "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings",
     "section": "",
-    "text": "arXiv preprint arXiv:2609.22188, 2026\nFind paper on Google Scholar"
+    "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-09-24-machine-learning-for-survival-analysis.html",
-    "href": "news/2026-09-24-machine-learning-for-survival-analysis.html",
-    "title": "New publication: Machine Learning for Survival Analysis",
+    "objectID": "news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
+    "href": "news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
+    "title": "New publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline",
     "section": "",
-    "text": "Chapman and Hall/CRC, 2027\nFind paper on Google Scholar"
+    "text": "arXiv preprint arXiv:2606.22608, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
-    "href": "news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
-    "title": "New publication: Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review",
+    "objectID": "news/2026-08-26-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "href": "news/2026-08-26-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "title": "New publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings",
     "section": "",
-    "text": "F&S Reviews, 100116, 2026\nSystematic review of menstrual blood as a non-invasive diagnostic medium for endometriosis, synthesising the available evidence on candidate biomarkers and on the methodological quality of existing studies.\nRead the paper (open access)"
+    "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
-    "href": "news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
-    "title": "New publication: Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study",
+    "objectID": "news/2026-08-07-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "href": "news/2026-08-07-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "title": "New publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings",
     "section": "",
-    "text": "Journal of Medical Internet Research 28, e85550, 2026\nFind paper on Google Scholar"
+    "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-02-18-mlsa-book.html",
-    "href": "news/2026-02-18-mlsa-book.html",
-    "title": "New book: Machine Learning in Survival Analysis",
+    "objectID": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
+    "href": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
+    "title": "New publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database",
     "section": "",
-    "text": "My online textbook Machine Learning in Survival Analysis, co-authored with Raphael Sonabend, is now available at mlsabook.com. The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open GitHub repository"
+    "text": "Study protocol for the use of propofol in adult intensive care unit patients …, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2025-10-01-menstrual-blood-ai-project.html",
-    "href": "news/2025-10-01-menstrual-blood-ai-project.html",
-    "title": "New project: Menstrual Blood Analysis with AI",
+    "objectID": "news/2026-01-15-deep-generative-models-dsa.html",
+    "href": "news/2026-01-15-deep-generative-models-dsa.html",
+    "title": "New publication: Deep generative models in digital subtraction angiography (DSA)",
     "section": "",
-    "text": "We started the Menstrual Blood AI project, exploring menstrual blood as a non-invasive diagnostic tool using AI. The project targets early detection of endometriosis, diabetes, and cancer biomarkers — aiming to reduce the 7–10 year diagnostic delay for endometriosis.\nProject page"
+    "text": "Artificial Intelligence Review\nDeep generative models such as GANs, VAEs, and diffusion models have demonstrated remarkable success in static medical imaging tasks. This systematic review synthesizes 20 peer-reviewed studies published between 2018 and 2025, offering a comprehensive analysis of generative model usage in angiographic imaging, covering tasks such as image generation, vessel segmentation, and stenosis detection.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2025-03-01-flexible-modelling-recurrent-events.html",
-    "href": "news/2025-03-01-flexible-modelling-recurrent-events.html",
-    "title": "New publication: Flexible modelling of time-varying exposures and recurrent events",
+    "objectID": "news/2025-07-01-predictive-modeling-periodontitis.html",
+    "href": "news/2025-07-01-predictive-modeling-periodontitis.html",
+    "title": "New publication: Predictive modeling for step II therapy response in periodontitis",
     "section": "",
-    "text": "Journal of the Royal Statistical Society Series C: Applied Statistics\nA flexible modelling approach to analyse time-varying exposures and recurrent events in team sports injuries, based on the piece-wise exponential additive mixed model. The effects of past high-intensity training loads may accumulate over time, and a penalty approach is proposed to identify the relevant time window at which past exposures impact current risk.\nFind paper on Google Scholar"
+    "text": "npj Digital Medicine\nMachine learning models were developed to predict changes in periodontal probing depth after step II therapy using patient-, tooth-, and site-specific clinical covariates. While predictive performance based on routine clinical data remains limited, models can stratify periodontal sites into meaningful categories and estimate the probability of pocket improvement.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "talks.html",
-    "href": "talks.html",
-    "title": "Talks & Workshops",
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
     "section": "",
-    "text": "2020\nA General Machine Learning Framework for Survival Analysis ECML PKDD 2020 — Gent, Belgium (Virtual) — September 19, 2020\nPiece-wise exponential (Additive Mixed) Modelling Tools for Survival Analysis ISCB41 — Krakow, Poland (Virtual) — August 25, 2020\npammtools: Survival Analysis using Generalized Additive Mixed Models R/Medicine 2020 — Virtual — August 29, 2020\n\n\n2019\nMapping Trypanasoma cruzi Infection Prevalence NTD Modelling Consortium Technical Meeting — Oxford, UK — March 18, 2019\n\n\n2017\nPenalized Estimation of Cumulative Effects 10th International Conference of the ERCIM WG (CMStatistics 2017) — London — December 17, 2017\nCoalition Analysis (KOALA) appliedR MeetUp — Munich, Germany — September 20, 2017"
+    "text": "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Machine Learning for Survival Analysis\n\n\n\n\n\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings\n\n\n\n\n\n\n\n\nAug 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review\n\n\n\n\n\n\n\n\nAug 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings\n\n\n\n\n\n\n\n\nAug 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\n\n\n\n\n\n\n\n\nMay 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database\n\n\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew project: Menstrual Blood Analysis with AI\n\n\n\n\n\n\n\n\nOct 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Predictive modeling for step II therapy response in periodontitis\n\n\n\n\n\n\n\n\nJul 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Flexible modelling of time-varying exposures and recurrent events\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "pammtools\nR package for fitting and analyzing piece-wise exponential additive mixed models (PAMMs) for survival analysis. Flexible modeling of time-varying effects, cumulative effects, and competing risks.\nDocumentation | CRAN | GitHub\n\n\n\n\n\nmlr3proba\nR package extending the mlr3 ecosystem for probabilistic predictions and survival analysis. Unified interface for survival learners, measures, and prediction types.\nDocumentation | GitHub\n\n\n\n\n\nMenstrual Blood AI\nExploring menstrual blood as a non-invasive diagnostic tool using AI. Targeting early detection of endometriosis, diabetes, and cancer biomarkers from an underutilized biological resource.\nProject page\n\n\n\n\n\nMachine Learning in Survival Analysis\nOnline textbook co-authored with Raphael Sonabend covering machine learning methods for survival analysis. Includes theory, worked examples in R, and practical guidance for practitioners.\nRead online\n\n\n\n\n\ncoalitions\nR package for Bayesian estimation of coalition probabilities in multi-party democracies. Combines survey data with MCMC sampling to estimate seat distributions and coalition scenarios.\nDocumentation | CRAN | GitHub\n\n\n\n\n\n\nCODAG — COVID-19 Data Analysis Group\nCollaborative research initiative at LMU Munich analyzing COVID-19 infection data, disease progression, and resource demand forecasting. Joint effort of the Institute for Statistics, the Institute for Medical Informatics, Biometrics and Epidemiology, and LMU’s Data Science Initiative.\nProject page"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Andreas Bender",
+    "section": "",
+    "text": "Head Machine Learning Consulting Unit (MLCU) Munich Center for Machine Learning (MCML) LMU Munich\nI am the head of the Machine Learning Consulting Unit (MLCU) at the Munich Center for Machine Learning and Senior Lecturer at the Department of Statistics at LMU Munich.\nMy research focuses on statistical and machine learning methods for non-standard data with correlations (hierarchical, longitudinal, spatial) and complex temporal processes with sampling bias and partial observability (survival analysis).\nI’m passionate about scientific consulting and knowledge transfer into domain science and industry."
+  },
+  {
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Andreas Bender",
+    "section": "Latest News",
+    "text": "Latest News\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 18, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 16, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#highlight-projects",
+    "href": "index.html#highlight-projects",
+    "title": "Andreas Bender",
+    "section": "Highlight Projects",
+    "text": "Highlight Projects\n\n\n\n\n\n\n\n\n\n\npammtools\n\n\nR package for survival analysis using piece-wise exponential additive mixed models (PAMMs).\n\n\n\n\nhref\n\n\nhttps://adibender.github.io/pammtools/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMachine Learning in Survival Analysis\n\n\nOnline textbook co-authored with Raphael Sonabend covering ML methods for survival analysis.\n\n\n\n\nhref\n\n\nhttps://www.mlsabook.com\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nmlr3proba\n\n\nR package extending mlr3 for probabilistic predictions and survival analysis.\n\n\n\n\nhref\n\n\nhttps://mlr3proba.mlr-org.com/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMenstrual Blood AI\n\n\nExploring menstrual blood as a non-invasive diagnostic tool using AI.\n\n\n\n\nhref\n\n\nhttps://menstrualbloodai.my.canva.site/mai\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
@@ -81,7 +109,7 @@
     "href": "publications.html#section-1",
     "title": "Publications",
     "section": "2026",
-    "text": "2026\n\nA large-scale neutral comparison study of survival models on low-dimensional data\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nMenstrual blood as a diagnostic tool for endometriosis: systematic review\nReduction techniques for survival analysis\nAutomated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis\nFairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\nInterpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\nStudy protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
+    "text": "2026\n\nA large-scale neutral comparison study of survival models on low-dimensional data\nEvaluating machine learning models in nonstandard settings: an overview and new findings\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nMenstrual blood as a diagnostic tool for endometriosis: systematic review\nReduction techniques for survival analysis\nAutomated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis\nFairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\nInterpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\nStudy protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
   },
   {
     "objectID": "publications.html#section-2",
@@ -102,7 +130,7 @@
     "href": "publications.html#section-4",
     "title": "Publications",
     "section": "2023",
-    "text": "2023\n\nA comprehensive machine learning benchmark study for radiomics-based survival analysis of CT imaging data in patients with hepatic metastases of CRC\nTime-varying determinants of graft failure in pediatric kidney transplantation in Europe\nRelevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database\nEvaluating machine learning models in non-standard settings: An overview and new findings\nChallenges in interpreting epidemiological surveillance data–experiences from Germany\nOn the Connection Between Language Change and Language Processing\nBedeutung der Proteinzufuhr für die Entwöhnung bei mechanisch beatmeten Intensivpatient* innen–Analyse einer großen internationalen Datenbank"
+    "text": "2023\n\nA comprehensive machine learning benchmark study for radiomics-based survival analysis of CT imaging data in patients with hepatic metastases of CRC\nTime-varying determinants of graft failure in pediatric kidney transplantation in Europe\nRelevance of protein intake for weaning in the mechanically ventilated critically ill: analysis of a large international database\nChallenges in interpreting epidemiological surveillance data–experiences from Germany\nOn the Connection Between Language Change and Language Processing\nBedeutung der Proteinzufuhr für die Entwöhnung bei mechanisch beatmeten Intensivpatient* innen–Analyse einer großen internationalen Datenbank"
   },
   {
     "objectID": "publications.html#section-5",
@@ -182,85 +210,64 @@
     "text": "Package ‘pacose’"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Andreas Bender",
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks & Workshops",
     "section": "",
-    "text": "Head Machine Learning Consulting Unit (MLCU) Munich Center for Machine Learning (MCML) LMU Munich\nI am the head of the Machine Learning Consulting Unit (MLCU) at the Munich Center for Machine Learning and Senior Lecturer at the Department of Statistics at LMU Munich.\nMy research focuses on statistical and machine learning methods for non-standard data with correlations (hierarchical, longitudinal, spatial) and complex temporal processes with sampling bias and partial observability (survival analysis).\nI’m passionate about scientific consulting and knowledge transfer into domain science and industry."
+    "text": "2020\nA General Machine Learning Framework for Survival Analysis ECML PKDD 2020 — Gent, Belgium (Virtual) — September 19, 2020\nPiece-wise exponential (Additive Mixed) Modelling Tools for Survival Analysis ISCB41 — Krakow, Poland (Virtual) — August 25, 2020\npammtools: Survival Analysis using Generalized Additive Mixed Models R/Medicine 2020 — Virtual — August 29, 2020\n\n\n2019\nMapping Trypanasoma cruzi Infection Prevalence NTD Modelling Consortium Technical Meeting — Oxford, UK — March 18, 2019\n\n\n2017\nPenalized Estimation of Cumulative Effects 10th International Conference of the ERCIM WG (CMStatistics 2017) — London — December 17, 2017\nCoalition Analysis (KOALA) appliedR MeetUp — Munich, Germany — September 20, 2017"
   },
   {
-    "objectID": "index.html#latest-news",
-    "href": "index.html#latest-news",
-    "title": "Andreas Bender",
-    "section": "Latest News",
-    "text": "Latest News\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 16, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\nNew publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html#highlight-projects",
-    "href": "index.html#highlight-projects",
-    "title": "Andreas Bender",
-    "section": "Highlight Projects",
-    "text": "Highlight Projects\n\n\n\n\n\n\n\n\n\n\npammtools\n\n\nR package for survival analysis using piece-wise exponential additive mixed models (PAMMs).\n\n\n\n\nhref\n\n\nhttps://adibender.github.io/pammtools/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMachine Learning in Survival Analysis\n\n\nOnline textbook co-authored with Raphael Sonabend covering ML methods for survival analysis.\n\n\n\n\nhref\n\n\nhttps://www.mlsabook.com\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nmlr3proba\n\n\nR package extending mlr3 for probabilistic predictions and survival analysis.\n\n\n\n\nhref\n\n\nhttps://mlr3proba.mlr-org.com/\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMenstrual Blood AI\n\n\nExploring menstrual blood as a non-invasive diagnostic tool using AI.\n\n\n\n\nhref\n\n\nhttps://menstrualbloodai.my.canva.site/mai\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "news/2025-03-01-flexible-modelling-recurrent-events.html",
+    "href": "news/2025-03-01-flexible-modelling-recurrent-events.html",
+    "title": "New publication: Flexible modelling of time-varying exposures and recurrent events",
     "section": "",
-    "text": "pammtools\nR package for fitting and analyzing piece-wise exponential additive mixed models (PAMMs) for survival analysis. Flexible modeling of time-varying effects, cumulative effects, and competing risks.\nDocumentation | CRAN | GitHub\n\n\n\n\n\nmlr3proba\nR package extending the mlr3 ecosystem for probabilistic predictions and survival analysis. Unified interface for survival learners, measures, and prediction types.\nDocumentation | GitHub\n\n\n\n\n\nMenstrual Blood AI\nExploring menstrual blood as a non-invasive diagnostic tool using AI. Targeting early detection of endometriosis, diabetes, and cancer biomarkers from an underutilized biological resource.\nProject page\n\n\n\n\n\nMachine Learning in Survival Analysis\nOnline textbook co-authored with Raphael Sonabend covering machine learning methods for survival analysis. Includes theory, worked examples in R, and practical guidance for practitioners.\nRead online\n\n\n\n\n\ncoalitions\nR package for Bayesian estimation of coalition probabilities in multi-party democracies. Combines survey data with MCMC sampling to estimate seat distributions and coalition scenarios.\nDocumentation | CRAN | GitHub\n\n\n\n\n\n\nCODAG — COVID-19 Data Analysis Group\nCollaborative research initiative at LMU Munich analyzing COVID-19 infection data, disease progression, and resource demand forecasting. Joint effort of the Institute for Statistics, the Institute for Medical Informatics, Biometrics and Epidemiology, and LMU’s Data Science Initiative.\nProject page"
+    "text": "Journal of the Royal Statistical Society Series C: Applied Statistics\nA flexible modelling approach to analyse time-varying exposures and recurrent events in team sports injuries, based on the piece-wise exponential additive mixed model. The effects of past high-intensity training loads may accumulate over time, and a penalty approach is proposed to identify the relevant time window at which past exposures impact current risk.\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
+    "objectID": "news/2025-10-01-menstrual-blood-ai-project.html",
+    "href": "news/2025-10-01-menstrual-blood-ai-project.html",
+    "title": "New project: Menstrual Blood Analysis with AI",
     "section": "",
-    "text": "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating machine learning models in nonstandard settings: an overview and new findings\n\n\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\n\n\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Machine Learning for Survival Analysis\n\n\n\n\n\n\n\n\nSep 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings\n\n\n\n\n\n\n\n\nAug 26, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review\n\n\n\n\n\n\n\n\nAug 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings\n\n\n\n\n\n\n\n\nAug 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\n\n\n\n\n\n\n\n\nMay 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database\n\n\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew book: Machine Learning in Survival Analysis\n\n\n\n\n\n\n\n\nFeb 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Deep generative models in digital subtraction angiography (DSA)\n\n\n\n\n\n\n\n\nJan 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nNew project: Menstrual Blood Analysis with AI\n\n\n\n\n\n\n\n\nOct 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Predictive modeling for step II therapy response in periodontitis\n\n\n\n\n\n\n\n\nJul 1, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nNew publication: Flexible modelling of time-varying exposures and recurrent events\n\n\n\n\n\n\n\n\nMar 1, 2025\n\n\n\n\n\nNo matching items"
+    "text": "We started the Menstrual Blood AI project, exploring menstrual blood as a non-invasive diagnostic tool using AI. The project targets early detection of endometriosis, diabetes, and cancer biomarkers — aiming to reduce the 7–10 year diagnostic delay for endometriosis.\nProject page"
   },
   {
-    "objectID": "news/2025-07-01-predictive-modeling-periodontitis.html",
-    "href": "news/2025-07-01-predictive-modeling-periodontitis.html",
-    "title": "New publication: Predictive modeling for step II therapy response in periodontitis",
+    "objectID": "news/2026-02-18-mlsa-book.html",
+    "href": "news/2026-02-18-mlsa-book.html",
+    "title": "New book: Machine Learning in Survival Analysis",
     "section": "",
-    "text": "npj Digital Medicine\nMachine learning models were developed to predict changes in periodontal probing depth after step II therapy using patient-, tooth-, and site-specific clinical covariates. While predictive performance based on routine clinical data remains limited, models can stratify periodontal sites into meaningful categories and estimate the probability of pocket improvement.\nFind paper on Google Scholar"
+    "text": "My online textbook Machine Learning in Survival Analysis, co-authored with Raphael Sonabend, is now available at mlsabook.com. The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open GitHub repository"
   },
   {
-    "objectID": "news/2026-01-15-deep-generative-models-dsa.html",
-    "href": "news/2026-01-15-deep-generative-models-dsa.html",
-    "title": "New publication: Deep generative models in digital subtraction angiography (DSA)",
+    "objectID": "news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
+    "href": "news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
+    "title": "New publication: Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study",
     "section": "",
-    "text": "Artificial Intelligence Review\nDeep generative models such as GANs, VAEs, and diffusion models have demonstrated remarkable success in static medical imaging tasks. This systematic review synthesizes 20 peer-reviewed studies published between 2018 and 2025, offering a comprehensive analysis of generative model usage in angiographic imaging, covering tasks such as image generation, vessel segmentation, and stenosis detection.\nFind paper on Google Scholar"
+    "text": "Journal of Medical Internet Research 28, e85550, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
-    "href": "news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
-    "title": "New publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database",
+    "objectID": "news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
+    "href": "news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
+    "title": "New publication: Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review",
     "section": "",
-    "text": "Study protocol for the use of propofol in adult intensive care unit patients …, 2026\nFind paper on Google Scholar"
+    "text": "F&S Reviews, 100116, 2026\nSystematic review of menstrual blood as a non-invasive diagnostic medium for endometriosis, synthesising the available evidence on candidate biomarkers and on the methodological quality of existing studies.\nRead the paper (open access)"
   },
   {
-    "objectID": "news/2026-08-07-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "href": "news/2026-08-07-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "title": "New publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings",
+    "objectID": "news/2026-09-24-machine-learning-for-survival-analysis.html",
+    "href": "news/2026-09-24-machine-learning-for-survival-analysis.html",
+    "title": "New publication: Machine Learning for Survival Analysis",
     "section": "",
-    "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
+    "text": "Chapman and Hall/CRC, 2027\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-08-26-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "href": "news/2026-08-26-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "title": "New publication: Evaluating Machine Learning Models in Nonstandard Settings: An Overview and New Findings",
+    "objectID": "news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
+    "href": "news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
+    "title": "New publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes",
     "section": "",
-    "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
+    "text": "arXiv preprint arXiv:2609.22188, 2026\nFind paper on Google Scholar"
   },
   {
-    "objectID": "news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
-    "href": "news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
-    "title": "New publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline",
-    "section": "",
-    "text": "arXiv preprint arXiv:2606.22608, 2026\nFind paper on Google Scholar"
-  },
-  {
-    "objectID": "news/2026-10-11-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-    "href": "news/2026-10-11-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "objectID": "news/2026-10-16-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+    "href": "news/2026-10-16-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
     "title": "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings",
     "section": "",
     "text": "Statistical Science 41 (3), 524-560, 2026\nFind paper on Google Scholar"
