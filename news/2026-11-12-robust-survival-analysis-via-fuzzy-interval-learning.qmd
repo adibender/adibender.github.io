@@ -1,0 +1,8 @@
+---
+title: "New publication: Robust Survival Analysis via Fuzzy Interval Learning"
+date: 2026-11-12
+---
+
+*Proceedings of the 35th ACM International Conference on Information and …, 2026*
+
+[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Robust%20Survival%20Analysis%20via%20Fuzzy%20Interval%20Learning%22)

@@ -4,19 +4,17 @@ title: "Publications"
 
 Full list and citation counts on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQAAAAJ&hl=en).
 
-## 2027
-
-- [Machine Learning for Survival Analysis](https://scholar.google.com/scholar?q=%22Machine%20Learning%20for%20Survival%20Analysis%22)
-
 ## 2026
 
 - [A large-scale neutral comparison study of survival models on low-dimensional data](https://scholar.google.com/scholar?q=%22A%20large-scale%20neutral%20comparison%20study%20of%20survival%20models%20on%20low-dimensional%20data%22)
 - [Evaluating machine learning models in nonstandard settings: an overview and new findings](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20nonstandard%20settings%3A%20an%20overview%20and%20new%20findings%22)
 - [Deep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review](https://scholar.google.com/scholar?q=%22Deep%20generative%20models%20in%20digital%20subtraction%20angiography%20%28DSA%29%20and%20X-ray%20angiography%3A%20a%20systematic%20review%22)
-- [Menstrual blood as a diagnostic tool for endometriosis: systematic review](https://scholar.google.com/scholar?q=%22Menstrual%20blood%20as%20a%20diagnostic%20tool%20for%20endometriosis%3A%20systematic%20review%22)
 - [Reduction techniques for survival analysis](https://scholar.google.com/scholar?q=%22Reduction%20techniques%20for%20survival%20analysis%22)
+- [Machine Learning for Survival Analysis](https://scholar.google.com/scholar?q=%22Machine%20Learning%20for%20Survival%20Analysis%22)
+- [Menstrual blood as a diagnostic tool for endometriosis: systematic review](https://scholar.google.com/scholar?q=%22Menstrual%20blood%20as%20a%20diagnostic%20tool%20for%20endometriosis%3A%20systematic%20review%22)
 - [Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline](https://scholar.google.com/scholar?q=%22Automated%20sign%20detection%20across%20the%20Electronic%20Babylonian%20Library%3A%20A%20large-scale%20dataset%20and%20end-to-end%20cuneiform%20OCR%20pipeline%22)
 - [Semantically Conditioned Diffusion Models for Cerebral DSA Synthesis](https://scholar.google.com/scholar?q=%22Semantically%20Conditioned%20Diffusion%20Models%20for%20Cerebral%20DSA%20Synthesis%22)
+- [Robust Survival Analysis via Fuzzy Interval Learning](https://scholar.google.com/scholar?q=%22Robust%20Survival%20Analysis%20via%20Fuzzy%20Interval%20Learning%22)
 - [Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes](https://scholar.google.com/scholar?q=%22Fairness%20Beyond%20Anonymization%3F%20Demographic%20Leakage%20in%20German%20LLM-Generated%20Resumes%22)
 - [Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study](https://scholar.google.com/scholar?q=%22Interpretations%20of%20Menstrual%20Blood%20Appearance%20and%20Diagnostic%20Potential%20Among%20Social%20Media%20Users%3A%20Cross-Sectional%20Mixed%20Methods%20Social%20Media%20Listening%20Study%22)
 - [Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database](https://scholar.google.com/scholar?q=%22Study%20protocol%20for%20the%20use%20of%20propofol%20in%20adult%20intensive%20care%20unit%20patients%3A%20a%20secondary%20analysis%20of%20an%20extensive%20international%20database%22)
@@ -58,9 +56,8 @@ Full list and citation counts on [Google Scholar](https://scholar.google.com/cit
 - [A downscaling approach to compare COVID-19 count data from databases aggregated at different spatial scales](https://scholar.google.com/scholar?q=%22A%20downscaling%20approach%20to%20compare%20COVID-19%20count%20data%20from%20databases%20aggregated%20at%20different%20spatial%20scales%22)
 - [Factorized structured regression for large-scale varying coefficient models](https://scholar.google.com/scholar?q=%22Factorized%20structured%20regression%20for%20large-scale%20varying%20coefficient%20models%22)
 - [Mundus vult decipi, ergo decipiatur: Visual Communication of Uncertainty in Election Polls](https://scholar.google.com/scholar?q=%22Mundus%20vult%20decipi%2C%20ergo%20decipiatur%3A%20Visual%20Communication%20of%20Uncertainty%20in%20Election%20Polls%22)
-- [EMT-Related Genes Have No Prognostic Relevance in Metastatic Colorectal Cancer as Opposed to Stage II/III: Analysis of the Randomised, Phase III Trial FIRE-3 (AIO KRK 0306; FIRE-3)](https://scholar.google.com/scholar?q=%22EMT-Related%20Genes%20Have%20No%20Prognostic%20Relevance%20in%20Metastatic%20Colorectal%20Cancer%20as%20Opposed%20to%20Stage%20II/III%3A%20Analysis%20of%20the%20Randomised%2C%20Phase%20III%20Trial%20FIRE-3%20%28AIO%20KRK%200306%3B%20FIRE-3%29%22)
-- [Examining properness in the external validation of survival models with squared and logarithmic losses](https://scholar.google.com/scholar?q=%22Examining%20properness%20in%20the%20external%20validation%20of%20survival%20models%20with%20squared%20and%20logarithmic%20losses%22)
 - [When Are Scoring Rules Proper? Bridging Theory and Practice in Survival Model Evaluation](https://scholar.google.com/scholar?q=%22When%20Are%20Scoring%20Rules%20Proper%3F%20Bridging%20Theory%20and%20Practice%20in%20Survival%20Model%20Evaluation%22)
+- [EMT-Related Genes Have No Prognostic Relevance in Metastatic Colorectal Cancer as Opposed to Stage II/III: Analysis of the Randomised, Phase III Trial FIRE-3 (AIO KRK 0306; FIRE-3)](https://scholar.google.com/scholar?q=%22EMT-Related%20Genes%20Have%20No%20Prognostic%20Relevance%20in%20Metastatic%20Colorectal%20Cancer%20as%20Opposed%20to%20Stage%20II/III%3A%20Analysis%20of%20the%20Randomised%2C%20Phase%20III%20Trial%20FIRE-3%20%28AIO%20KRK%200306%3B%20FIRE-3%29%22)
 
 ## 2021
 
