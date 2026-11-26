@@ -1,0 +1,13 @@
+---
+title: "Talk: Survival PFNs"
+date: 2026-11-12
+---
+
+*PFN November Workshop, AI-BAY-HEALTH, FAU Erlangen (invited)*
+
+Presented *Survival PFNs* at the AI-BAY-HEALTH joint workshop on
+tabular foundation models, hosted by the Department Artificial Intelligence in
+Biomedical Engineering at FAU Erlangen-Nürnberg. The workshop brought together
+groups from LMU Munich (MCML, muniq.ai) and FAU to discuss prior-data fitted
+networks (PFNs) for health data and to start joint projects towards a Bavarian
+foundation model for health data.
