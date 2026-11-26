@@ -1,0 +1,23 @@
+---
+title: "Talk: An engine layer for eScriptorium"
+date: 2026-11-26
+---
+
+*Workshop of the DHd working group on OCR, Tübingen University Library (invited)*
+
+A model-agnostic abstraction layer for eScriptorium: OCR and HTR engines plug in
+as separate packages behind one contract, without changes to the core.
+
+- **Kraken** — unchanged behind the layer
+- **Tesseract** — [engine package](https://github.com/adibender/escriptorium-engine-tesseract)
+- **TrOCR** — Hugging Face models, [engine package](https://github.com/adibender/escriptorium-engine-trocr)
+- **OpenAI-compatible APIs** — remote models, e.g. vision-language models, [engine package](https://github.com/adibender/escriptorium-engine-openai-api-compatible)
+
+[Code (engine-layer branch)](https://gitlab.com/adibender-gitlab/escriptorium/-/tree/feature/engine-layer-upstream) ·
+[Proposal upstream](https://gitlab.com/scripta/escriptorium/-/issues/1238)
+
+![](/images/berd-logo.svg){width=180px}
+
+.. funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)
+under the National Research Data Infrastructure – NFDI 27/1-2026, project number
+460037581.

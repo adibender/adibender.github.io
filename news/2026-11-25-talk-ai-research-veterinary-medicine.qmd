@@ -1,0 +1,11 @@
+---
+title: "Talk: AI in research and data analysis"
+date: 2026-11-25
+---
+
+*„KI Lunch & Learn" webinar series, Faculty of Veterinary Medicine, LMU Munich (invited)*
+
+In my talk *Einsatz von KI in Forschung und Datenanalyse* I sorted out the terms
+AI, machine learning, deep learning and agents, showed in a live demo how agents
+can support data analysis and visualisation, and discussed the risks: data
+protection, missing verification and auditability.
