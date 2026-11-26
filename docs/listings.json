@@ -1,11 +1,12 @@
 [
   {
-    "listing": "/news.html",
+    "listing": "/index.html",
     "items": [
       "/news/2026-11-26-talk-escriptorium-engine-layer.html",
       "/news/2026-11-25-talk-ai-research-veterinary-medicine.html",
       "/news/2026-11-18-pharmacological-stratification-of-fall-risk-increasing-drugs-for-prevention-of-f.html",
       "/news/2026-11-12-robust-survival-analysis-via-fuzzy-interval-learning.html",
+      "/news/2026-11-12-talk-survival-pfns.html",
       "/news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
       "/news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
       "/news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
@@ -21,12 +22,13 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/news.html",
     "items": [
       "/news/2026-11-26-talk-escriptorium-engine-layer.html",
       "/news/2026-11-25-talk-ai-research-veterinary-medicine.html",
       "/news/2026-11-18-pharmacological-stratification-of-fall-risk-increasing-drugs-for-prevention-of-f.html",
       "/news/2026-11-12-robust-survival-analysis-via-fuzzy-interval-learning.html",
+      "/news/2026-11-12-talk-survival-pfns.html",
       "/news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
       "/news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
       "/news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
