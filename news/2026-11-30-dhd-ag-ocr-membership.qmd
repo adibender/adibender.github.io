@@ -1,0 +1,10 @@
+---
+title: "Joined the DHd working group on OCR"
+date: 2026-11-30
+---
+
+*DHd-AG OCR — Optical Character Recognition for the Digital Humanities*
+
+I have joined the [DHd working group on OCR](https://dhd-ag-ocr.github.io/), which brings
+together libraries, archives and research institutions working on text recognition for
+historical sources.

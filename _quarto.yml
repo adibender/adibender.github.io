@@ -11,6 +11,7 @@ project:
 
 website:
   title: "Andreas Bender"
+  favicon: images/favicon.png
   navbar:
     left:
       - href: index.qmd

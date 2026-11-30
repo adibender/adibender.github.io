@@ -16,3 +16,5 @@ static/slides/appliedR-slides/.git
 *_gen/
 
 /.quarto/
+
+**/*.quarto_ipynb
