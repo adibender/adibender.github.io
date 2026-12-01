@@ -439,8 +439,16 @@ def link_for(title, pub_links=None):
     return f"https://scholar.google.com/scholar?q={quote(chr(34) + title + chr(34))}", False
 
 
+# Titles that belong on the publication list but must not get a
+# "New publication" news item of their own (the book has its own items).
+NO_NEWS_TITLES = ["Machine Learning for Survival Analysis"]
+
+
 def generate_news_item(pub):
     """Create a news .qmd file for a new publication."""
+    if any(t.lower() == pub["title"].strip().lower() for t in NO_NEWS_TITLES):
+        log.info(f"No news item for {pub['title']} (on the no-news list)")
+        return
     today = date.today().isoformat()
     slug = slugify(pub["title"])
     filename = f"{today}-{slug}.qmd"

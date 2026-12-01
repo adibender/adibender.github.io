@@ -1,29 +1,5 @@
 [
   {
-    "listing": "/index.html",
-    "items": [
-      "/news/2026-11-30-dhd-ag-ocr-membership.html",
-      "/news/2026-11-26-talk-escriptorium-engine-layer.html",
-      "/news/2026-11-25-talk-ai-research-veterinary-medicine.html",
-      "/news/2026-11-18-pharmacological-stratification-of-fall-risk-increasing-drugs-for-prevention-of-f.html",
-      "/news/2026-11-12-robust-survival-analysis-via-fuzzy-interval-learning.html",
-      "/news/2026-11-12-talk-survival-pfns.html",
-      "/news/2026-10-19-mlsa-book-preorder.html",
-      "/news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
-      "/news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
-      "/news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
-      "/news/2026-09-24-machine-learning-for-survival-analysis.html",
-      "/news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
-      "/news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
-      "/news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
-      "/news/2026-02-18-mlsa-book.html",
-      "/news/2026-01-15-deep-generative-models-dsa.html",
-      "/news/2025-10-01-menstrual-blood-ai-project.html",
-      "/news/2025-07-01-predictive-modeling-periodontitis.html",
-      "/news/2025-03-01-flexible-modelling-recurrent-events.html"
-    ]
-  },
-  {
     "listing": "/news.html",
     "items": [
       "/news/2026-11-30-dhd-ag-ocr-membership.html",
@@ -36,7 +12,29 @@
       "/news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
       "/news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
       "/news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
-      "/news/2026-09-24-machine-learning-for-survival-analysis.html",
+      "/news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
+      "/news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
+      "/news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
+      "/news/2026-02-18-mlsa-book.html",
+      "/news/2026-01-15-deep-generative-models-dsa.html",
+      "/news/2025-10-01-menstrual-blood-ai-project.html",
+      "/news/2025-07-01-predictive-modeling-periodontitis.html",
+      "/news/2025-03-01-flexible-modelling-recurrent-events.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/2026-11-30-dhd-ag-ocr-membership.html",
+      "/news/2026-11-26-talk-escriptorium-engine-layer.html",
+      "/news/2026-11-25-talk-ai-research-veterinary-medicine.html",
+      "/news/2026-11-18-pharmacological-stratification-of-fall-risk-increasing-drugs-for-prevention-of-f.html",
+      "/news/2026-11-12-robust-survival-analysis-via-fuzzy-interval-learning.html",
+      "/news/2026-11-12-talk-survival-pfns.html",
+      "/news/2026-10-19-mlsa-book-preorder.html",
+      "/news/2026-10-18-evaluating-machine-learning-models-in-nonstandard-settings-an-overview-and-new-f.html",
+      "/news/2026-10-05-automated-sign-detection-across-the-electronic-babylonian-library-a-large-scale-.html",
+      "/news/2026-10-05-fairness-beyond-anonymization-demographic-leakage-in-german-llm-generated-resume.html",
       "/news/2026-08-15-menstrual-blood-as-a-diagnostic-tool-for-endometriosis-systematic-review.html",
       "/news/2026-05-14-interpretations-of-menstrual-blood-appearance-and-diagnostic-potential-among-soc.html",
       "/news/2026-03-09-study-protocol-for-the-use-of-propofol-in-adult-intensive-care-unit-patients-a-s.html",
