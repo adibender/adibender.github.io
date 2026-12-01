@@ -114,7 +114,3 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQA
 
 - [Random forest Gini importance favours SNPs with large minor allele frequency: impact, sources and recommendations](https://doi.org/10.1093/bib/bbr053)
 - [Determinants of therapy failure in venom immunotherapy](https://scholar.google.com/scholar?q=%22Determinants%20of%20therapy%20failure%20in%20venom%20immunotherapy%22)
-
-## 
-
-- [Package ‘pacose’](https://scholar.google.com/scholar?q=%22Package%20%E2%80%98pacose%E2%80%99%22)

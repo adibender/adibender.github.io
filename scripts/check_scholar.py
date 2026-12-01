@@ -74,7 +74,8 @@ def normalize_title(title):
 
 
 # Titles to skip (e.g. internal reports, non-peer-reviewed)
-SKIP_PATTERNS = ["CODAG", "CoDAG"]
+# "pacose" is a Scholar artefact (a package manual, not a publication)
+SKIP_PATTERNS = ["CODAG", "CoDAG", "pacose"]
 
 
 def should_skip(title):
