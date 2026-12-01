@@ -1,5 +1,6 @@
 ---
 title: "New project: Menstrual Blood Analysis with AI"
+image: /images/news/placeholder.png
 date: 2025-10-01
 ---
 

@@ -37,7 +37,7 @@ Exploring menstrual blood as a non-invasive diagnostic tool using AI. Targeting 
 ::: {.project-card}
 [![](images/projects/mlsa.png){.project-img}](https://www.mlsabook.com)
 
-### [Machine Learning in Survival Analysis](https://www.mlsabook.com)
+### [Machine Learning for Survival Analysis](https://www.mlsabook.com)
 
 Online textbook co-authored with Raphael Sonabend covering machine learning methods for survival analysis. Includes theory, worked examples in R, and practical guidance for practitioners.
 

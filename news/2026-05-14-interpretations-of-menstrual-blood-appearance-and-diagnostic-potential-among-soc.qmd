@@ -1,8 +1,9 @@
 ---
 title: "New publication: Interpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study"
+image: /images/news/paper.png
 date: 2026-05-14
 ---
 
 *Journal of Medical Internet Research 28, e85550, 2026*
 
-[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Interpretations%20of%20Menstrual%20Blood%20Appearance%20and%20Diagnostic%20Potential%20Among%20Social%20Media%20Users%3A%20Cross-Sectional%20Mixed%20Methods%20Social%20Media%20Listening%20Study%22)
+[Read the paper](https://doi.org/10.2196/85550)

@@ -18,3 +18,5 @@ static/slides/appliedR-slides/.git
 /.quarto/
 
 **/*.quarto_ipynb
+
+scripts/__pycache__/

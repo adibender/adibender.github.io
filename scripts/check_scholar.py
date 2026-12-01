@@ -411,6 +411,33 @@ def get_latest_news_date():
     return max(dates) if dates else None
 
 
+PUB_LINKS_PATH = SCRIPT_DIR / "pub_links.json"
+
+
+def normalize_for_link(title):
+    return re.sub(r"[^a-z0-9]+", "", title.lower())
+
+
+def load_pub_links():
+    """Real article URLs by title, built by scripts/build_pub_links.py."""
+    if not PUB_LINKS_PATH.exists():
+        return {}
+    try:
+        return json.loads(PUB_LINKS_PATH.read_text())
+    except Exception as exc:
+        log.error(f"Could not read {PUB_LINKS_PATH}: {exc}")
+        return {}
+
+
+def link_for(title, pub_links=None):
+    """The article itself where we know it, a Scholar search only as fallback."""
+    pub_links = load_pub_links() if pub_links is None else pub_links
+    url = pub_links.get(normalize_for_link(title))
+    if url:
+        return url, True
+    return f"https://scholar.google.com/scholar?q={quote(chr(34) + title + chr(34))}", False
+
+
 def generate_news_item(pub):
     """Create a news .qmd file for a new publication."""
     today = date.today().isoformat()
@@ -420,15 +447,15 @@ def generate_news_item(pub):
 
     journal = pub.get("journal", "")
     venue_line = f"*{journal}*\n\n" if journal else ""
-    scholar_q = quote(f'"{pub["title"]}"')
-    scholar_link = f"https://scholar.google.com/scholar?q={scholar_q}"
+    link, is_direct = link_for(pub["title"])
+    link_text = "Read the paper" if is_direct else "Find paper on Google Scholar"
 
     content = f"""---
 title: "New publication: {pub['title']}"
 date: {today}
 ---
 
-{venue_line}[Find paper on Google Scholar]({scholar_link})
+{venue_line}[{link_text}]({link})
 """
 
     filepath.write_text(content)
@@ -582,6 +609,7 @@ def update_publications_page(pubs):
     """Regenerate publications.qmd from current Scholar data."""
     from collections import OrderedDict
 
+    pub_links = load_pub_links()
     pubs_sorted = sorted(pubs, key=lambda x: str(x.get("year", "0")), reverse=True)
     by_year = OrderedDict()
     for p in pubs_sorted:
@@ -593,7 +621,7 @@ def update_publications_page(pubs):
         'title: "Publications"',
         "---",
         "",
-        "Full list and citation counts on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQAAAAJ&hl=en).",
+        "Full list on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQAAAAJ&hl=en).",
         "",
     ]
 
@@ -602,9 +630,8 @@ def update_publications_page(pubs):
         lines.append("")
         for p in papers:
             title = p["title"]
-            search_q = quote(f'"{title}"')
-            scholar_link = f"https://scholar.google.com/scholar?q={search_q}"
-            lines.append(f"- [{title}]({scholar_link})")
+            link, _ = link_for(title, pub_links)
+            lines.append(f"- [{title}]({link})")
         lines.append("")
 
     pub_path = SITE_DIR / "publications.qmd"

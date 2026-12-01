@@ -1,5 +1,6 @@
 ---
 title: "New publication: Menstrual Blood as a Diagnostic Tool for Endometriosis: Systematic Review"
+image: /images/news/paper.png
 date: 2026-08-15
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings"
+image: /images/news/paper.png
 date: 2026-10-18
 ---
 
 *Statistical Science 41 (3), 524-560, 2026*
 
-[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Evaluating%20machine%20learning%20models%20in%20nonstandard%20settings%3A%20an%20overview%20and%20new%20findings%22)
+[Read the paper](https://doi.org/10.1214/25-STS984)

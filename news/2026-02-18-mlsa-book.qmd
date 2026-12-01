@@ -1,6 +1,7 @@
 ---
-title: "New book: Machine Learning in Survival Analysis"
+title: "New book: Machine Learning for Survival Analysis"
+image: /images/news/paper.png
 date: 2026-02-18
 ---
 
-My online textbook *Machine Learning in Survival Analysis*, co-authored with Raphael Sonabend, is now available at [mlsabook.com](https://www.mlsabook.com). The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open [GitHub repository](https://github.com/mlsa-book/MLSA)
+My online textbook *Machine Learning for Survival Analysis*, co-authored with Raphael Sonabend, is now available at [mlsabook.com](https://www.mlsabook.com). The book is a work in progress — feedback and suggestions, issues and PRs are very welcome in our open [GitHub repository](https://github.com/mlsa-book/MLSA)

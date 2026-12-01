@@ -1,8 +1,9 @@
 ---
 title: "New publication: Pharmacological stratification of fall-risk-increasing drugs for prevention of fall-related injuries in older adults: a population-based cohort study"
+image: /images/news/paper.png
 date: 2026-11-18
 ---
 
 *Age and Ageing 55 (9), afag280, 2026*
 
-[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Pharmacological%20stratification%20of%20fall-risk-increasing%20drugs%20for%20prevention%20of%20fall-related%20injuries%20in%20older%20adults%3A%20a%20population-based%20cohort%20study%22)
+[Read the paper](https://doi.org/10.1093/ageing/afag280)

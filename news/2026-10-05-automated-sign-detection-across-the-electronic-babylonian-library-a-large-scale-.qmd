@@ -1,8 +1,9 @@
 ---
 title: "New publication: Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline"
+image: /images/news/paper.png
 date: 2026-10-05
 ---
 
 *arXiv preprint arXiv:2606.22608, 2026*
 
-[Find paper on Google Scholar](https://scholar.google.com/scholar?q=%22Automated%20sign%20detection%20across%20the%20Electronic%20Babylonian%20Library%3A%20A%20large-scale%20dataset%20and%20end-to-end%20cuneiform%20OCR%20pipeline%22)
+[Read the paper](https://doi.org/10.48550/arXiv.2606.22608)

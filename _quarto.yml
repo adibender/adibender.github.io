@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    # referenced only from listing metadata, so quarto would not copy it otherwise
+    - images/news/placeholder.png
   render:
     - index.qmd
     - publications.qmd

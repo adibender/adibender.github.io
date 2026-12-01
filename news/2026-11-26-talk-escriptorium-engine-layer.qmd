@@ -1,6 +1,7 @@
 ---
 title: "Talk: An engine layer for eScriptorium"
 date: 2026-11-26
+image: /images/news/berd.png
 ---
 
 *Workshop of the DHd working group on OCR, Tübingen University Library (invited)*

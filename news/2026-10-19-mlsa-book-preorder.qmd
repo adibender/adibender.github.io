@@ -1,0 +1,18 @@
+---
+title: "Machine Learning for Survival Analysis: available for pre-order"
+date: 2026-10-19
+image: /images/news/mlsa-book.png
+---
+
+*Chapman & Hall/CRC, 284 pages*
+
+The book I wrote with Raphael Sonabend is now listed at
+[Chapman & Hall/CRC](https://www.routledge.com/9781032537498) and can be pre-ordered.
+It covers machine learning methods for survival analysis end to end: the survival task
+and its evaluation, traditional models, random forests, support vector machines,
+gradient boosting, neural networks, and reduction techniques that turn survival problems
+into regression or classification.
+
+The online version stays free at [mlsabook.com](https://www.mlsabook.com).
+
+The code **MLSA30** gives 30% off at Routledge until 5 January 2027.
