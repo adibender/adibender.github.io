@@ -1,6 +1,6 @@
 ---
 title: "New publication: Machine Learning for Survival Analysis"
-image: /images/news/paper.png
+image: /images/news/book.png
 date: 2026-09-24
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New publication: Study protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
-image: /images/news/paper.png
+image: /images/news/propofol.png
 date: 2026-03-09
 ---
 

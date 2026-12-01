@@ -1,6 +1,5 @@
 ---
 title: "New publication: Pharmacological stratification of fall-risk-increasing drugs for prevention of fall-related injuries in older adults: a population-based cohort study"
-image: /images/news/paper.png
 date: 2026-11-18
 ---
 

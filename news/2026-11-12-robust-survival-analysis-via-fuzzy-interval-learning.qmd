@@ -1,6 +1,6 @@
 ---
 title: "New publication: Robust Survival Analysis via Fuzzy Interval Learning"
-image: /images/news/paper.png
+image: /images/news/fuzzy.png
 date: 2026-11-12
 ---
 

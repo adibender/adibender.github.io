@@ -22,7 +22,6 @@ listing:
     sort: "date desc"
     type: default
     max-items: 3
-    image-placeholder: images/news/placeholder.png
     image-height: "120px"
   - id: highlight-projects
     contents: highlights.yml

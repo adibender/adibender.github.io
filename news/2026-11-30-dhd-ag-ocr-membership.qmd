@@ -1,6 +1,5 @@
 ---
 title: "Joined the DHd working group on OCR"
-image: /images/news/placeholder.png
 date: 2026-11-30
 ---
 

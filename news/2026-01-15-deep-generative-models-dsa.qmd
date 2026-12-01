@@ -1,6 +1,6 @@
 ---
 title: "New publication: Deep generative models in digital subtraction angiography (DSA)"
-image: /images/news/paper.png
+image: /images/news/dsa.png
 date: 2026-01-15
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Talk: Survival PFNs"
-image: /images/news/talk.png
+image: /images/news/talk-pfn.png
 date: 2026-11-12
 ---
 

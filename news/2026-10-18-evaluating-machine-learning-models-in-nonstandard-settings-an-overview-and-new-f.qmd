@@ -1,6 +1,6 @@
 ---
 title: "New publication: Evaluating machine learning models in nonstandard settings: an overview and new findings"
-image: /images/news/paper.png
+image: /images/news/nonstandard.png
 date: 2026-10-18
 ---
 

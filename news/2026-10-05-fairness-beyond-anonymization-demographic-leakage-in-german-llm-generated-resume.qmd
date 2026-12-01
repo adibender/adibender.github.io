@@ -1,6 +1,6 @@
 ---
 title: "New publication: Fairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes"
-image: /images/news/paper.png
+image: /images/news/fairness.png
 date: 2026-10-05
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "New publication: Flexible modelling of time-varying exposures and recurrent events"
-image: /images/news/paper.png
+image: /images/news/flexible.png
 date: 2025-03-01
 ---
 

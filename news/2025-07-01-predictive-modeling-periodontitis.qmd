@@ -1,6 +1,6 @@
 ---
 title: "New publication: Predictive modeling for step II therapy response in periodontitis"
-image: /images/news/paper.png
+image: /images/news/perio.png
 date: 2025-07-01
 ---
 

@@ -94,20 +94,42 @@
   text-align: left;
   display: flex;
   flex-direction: row;
-  align-items: baseline;
+  align-items: center;
   gap: 0;
-  padding: 0.4rem 0;
+  margin-bottom: 0;
+  padding: 0.5rem 0;
   border-bottom: 1px solid #dde1e6;
 }
 
-/* Hide empty thumbnail placeholders so titles get full width */
+/* Preview on the right; items without one simply leave the column empty. */
 .quarto-about-jolla .news-section .quarto-post .thumbnail {
-  display: none;
+  order: 1;
+  flex: 0 0 150px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.quarto-about-jolla .news-section .quarto-post .thumbnail .thumbnail-image {
+  height: 56px !important;
+  width: auto !important;
+  max-width: 150px;
+  margin: 0;
+  display: block;
+  object-fit: contain !important;
+  background: transparent;
+}
+
+.quarto-about-jolla .news-section .quarto-post .thumbnail a {
+  display: block;
+  line-height: 0;
 }
 
 .quarto-about-jolla .news-section .quarto-post .metadata {
   flex: 0 0 120px;
   order: -1;
+  margin-top: 0;
+  padding-bottom: 0;
 }
 
 .quarto-about-jolla .news-section .quarto-post .body {
@@ -242,4 +264,13 @@
 .project-card p:last-child {
   margin-bottom: 1.25rem;
   font-size: 0.85rem;
+}
+
+/* News thumbnails show the whole picture: a title slide, a cover or a paper's
+   first page is unusable once it is cropped to a strip. */
+.quarto-listing .thumbnail .thumbnail-image {
+  width: auto !important;
+  max-width: 100%;
+  object-fit: contain !important;
+  background: transparent;
 }

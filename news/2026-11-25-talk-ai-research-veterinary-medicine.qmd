@@ -1,6 +1,6 @@
 ---
 title: "Talk: AI in research and data analysis"
-image: /images/news/talk.png
+image: /images/news/talk-vet.png
 date: 2026-11-25
 ---
 

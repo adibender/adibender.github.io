@@ -5,7 +5,6 @@ listing:
   sort: "date desc"
   type: default
   max-items: 20
-  image-placeholder: images/news/placeholder.png
   image-height: "120px"
   categories: false
 ---
