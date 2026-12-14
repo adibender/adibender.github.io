@@ -9,10 +9,10 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQA
 - [A large-scale neutral comparison study of survival models on low-dimensional data](https://doi.org/10.1093/bioinformatics/btag186)
 - [Evaluating machine learning models in nonstandard settings: an overview and new findings](https://doi.org/10.1214/25-STS984)
 - [Deep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review](https://doi.org/10.1007/s10462-026-11498-6)
+- [Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline](https://doi.org/10.48550/arXiv.2606.22608)
 - [Reduction techniques for survival analysis](https://doi.org/10.1007/s10985-026-09714-0)
 - [Machine Learning for Survival Analysis](https://www.routledge.com/9781032537498)
 - [Menstrual blood as a diagnostic tool for endometriosis: systematic review](https://doi.org/10.1016/j.xfnr.2026.100116)
-- [Automated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline](https://doi.org/10.48550/arXiv.2606.22608)
 - [Semantically Conditioned Diffusion Models for Cerebral DSA Synthesis](https://doi.org/10.48550/arXiv.2602.11703)
 - [Robust Survival Analysis via Fuzzy Interval Learning](https://doi.org/10.1145/3799682.3839863)
 - [Pharmacological stratification of fall-risk-increasing drugs for prevention of fall-related injuries in older adults: a population-based cohort study](https://doi.org/10.1093/ageing/afag280)
@@ -26,10 +26,10 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQA
 - [Flexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries](https://doi.org/10.1093/jrsssc/qlae059)
 - [Mlr3extralearners: expanding the mlr3 ecosystem with community-driven learner integration](https://doi.org/10.21105/joss.08331)
 - [Machine learning-based forecasting of daily acute ischemic stroke admissions using weather data](https://doi.org/10.1038/s41746-025-01619-w)
+- [On Training Survival Models with Scoring Rules](https://doi.org/10.1007/978-3-032-06109-6_5)
 - [High‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression](https://doi.org/10.1002/bimj.70036)
 - [Multi-state Models For Disease Histories Based On Longitudinal Data](https://doi.org/10.48550/arXiv.2509.19956)
 - [Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety](https://doi.org/10.1007/978-3-032-06129-4_11)
-- [On Training Survival Models with Scoring Rules](https://doi.org/10.1007/978-3-032-06109-6_5)
 
 ## 2024
 
@@ -114,3 +114,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=pYXcdVQA
 
 - [Random forest Gini importance favours SNPs with large minor allele frequency: impact, sources and recommendations](https://doi.org/10.1093/bib/bbr053)
 - [Determinants of therapy failure in venom immunotherapy](https://scholar.google.com/scholar?q=%22Determinants%20of%20therapy%20failure%20in%20venom%20immunotherapy%22)
+
+## 
+
+- [Adapting an ECG-Image Foundation Model for False Ventricular Tachycardia Alarm Suppression in ICU Monitoring](https://scholar.google.com/scholar?q=%22Adapting%20an%20ECG-Image%20Foundation%20Model%20for%20False%20Ventricular%20Tachycardia%20Alarm%20Suppression%20in%20ICU%20Monitoring%22)

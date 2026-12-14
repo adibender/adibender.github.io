@@ -109,14 +109,14 @@
     "href": "publications.html#section",
     "title": "Publications",
     "section": "2026",
-    "text": "2026\n\nA large-scale neutral comparison study of survival models on low-dimensional data\nEvaluating machine learning models in nonstandard settings: an overview and new findings\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nReduction techniques for survival analysis\nMachine Learning for Survival Analysis\nMenstrual blood as a diagnostic tool for endometriosis: systematic review\nAutomated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis\nRobust Survival Analysis via Fuzzy Interval Learning\nPharmacological stratification of fall-risk-increasing drugs for prevention of fall-related injuries in older adults: a population-based cohort study\nFairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\nInterpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\nStudy protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
+    "text": "2026\n\nA large-scale neutral comparison study of survival models on low-dimensional data\nEvaluating machine learning models in nonstandard settings: an overview and new findings\nDeep generative models in digital subtraction angiography (DSA) and X-ray angiography: a systematic review\nAutomated sign detection across the Electronic Babylonian Library: A large-scale dataset and end-to-end cuneiform OCR pipeline\nReduction techniques for survival analysis\nMachine Learning for Survival Analysis\nMenstrual blood as a diagnostic tool for endometriosis: systematic review\nSemantically Conditioned Diffusion Models for Cerebral DSA Synthesis\nRobust Survival Analysis via Fuzzy Interval Learning\nPharmacological stratification of fall-risk-increasing drugs for prevention of fall-related injuries in older adults: a population-based cohort study\nFairness Beyond Anonymization? Demographic Leakage in German LLM-Generated Resumes\nInterpretations of Menstrual Blood Appearance and Diagnostic Potential Among Social Media Users: Cross-Sectional Mixed Methods Social Media Listening Study\nStudy protocol for the use of propofol in adult intensive care unit patients: a secondary analysis of an extensive international database"
   },
   {
     "objectID": "publications.html#section-1",
     "href": "publications.html#section-1",
     "title": "Publications",
     "section": "2025",
-    "text": "2025\n\nPredictive modeling for step II therapy response in periodontitis-model development and validation\nFlexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries\nMlr3extralearners: expanding the mlr3 ecosystem with community-driven learner integration\nMachine learning-based forecasting of daily acute ischemic stroke admissions using weather data\nHigh‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression\nMulti-state Models For Disease Histories Based On Longitudinal Data\nEnhancing Traffic Accident Classifications: Application of NLP Methods for City Safety\nOn Training Survival Models with Scoring Rules"
+    "text": "2025\n\nPredictive modeling for step II therapy response in periodontitis-model development and validation\nFlexible modelling of time-varying exposures and recurrent events to analyse training load effects in team sports injuries\nMlr3extralearners: expanding the mlr3 ecosystem with community-driven learner integration\nMachine learning-based forecasting of daily acute ischemic stroke admissions using weather data\nOn Training Survival Models with Scoring Rules\nHigh‐Dimensional Variable Selection With Competing Events Using Cooperative Penalized Regression\nMulti-state Models For Disease Histories Based On Longitudinal Data\nEnhancing Traffic Accident Classifications: Application of NLP Methods for City Safety"
   },
   {
     "objectID": "publications.html#section-2",
@@ -201,6 +201,13 @@
     "title": "Publications",
     "section": "2012",
     "text": "2012\n\nRandom forest Gini importance favours SNPs with large minor allele frequency: impact, sources and recommendations\nDeterminants of therapy failure in venom immunotherapy"
+  },
+  {
+    "objectID": "publications.html#section-14",
+    "href": "publications.html#section-14",
+    "title": "Publications",
+    "section": "",
+    "text": "Adapting an ECG-Image Foundation Model for False Ventricular Tachycardia Alarm Suppression in ICU Monitoring"
   },
   {
     "objectID": "talks.html",
